@@ -1,0 +1,33 @@
+Software Engineer Position
+
+We are seeking a talented Software Engineer to join our dynamic development team. The ideal candidate will have strong technical skills and experience in building scalable web applications.
+
+Required Qualifications:
+- Bachelor's degree in Computer Science or related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python and JavaScript
+- Experience with React framework for frontend development
+- Knowledge of RESTful API design and implementation
+- Experience with SQL databases (PostgreSQL preferred)
+- Familiarity with Git version control
+- Understanding of Docker and containerization
+- Experience with cloud platforms (AWS preferred)
+- Strong problem-solving skills and attention to detail
+
+Preferred Skills:
+- Experience with FastAPI or Flask
+- Knowledge of machine learning basics
+- Experience with CI/CD pipelines
+- Understanding of microservices architecture
+- Experience with Linux/Unix systems
+
+Responsibilities:
+- Design and develop scalable web applications
+- Write clean, maintainable, and well-documented code
+- Collaborate with cross-functional teams
+- Participate in code reviews and technical discussions
+- Troubleshoot and debug applications
+- Stay updated with latest technologies and best practices
+
+This is a full-time position with competitive salary and benefits package.
+
